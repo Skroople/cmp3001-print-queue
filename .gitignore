@@ -1,0 +1,6 @@
+out/
+*.class
+.DS_Store
+*.zip
+# course handout, not mine to publish
+CMP3001 2026 Process Synchronization Project.docx
